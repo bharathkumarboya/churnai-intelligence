@@ -1,0 +1,5 @@
+{
+  "name": "ChurnAI: Customer Retention System",
+  "description": "An AI-powered customer churn prediction and retention dashboard with explainable insights and smart recommendations.",
+  "requestFramePermissions": []
+}
